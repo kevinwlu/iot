@@ -175,6 +175,7 @@
 * [Probiotic](https://en.wikipedia.org/wiki/Probiotic)
 * [Psychobiotic](https://en.wikipedia.org/wiki/Psychobiotic)
 * [Pulse diagnosis](https://en.wikipedia.org/wiki/Pulse_diagnosis)
+* [Pulse oximetry](https://en.wikipedia.org/wiki/Pulse_oximetry)
 * [Quest Diagnostics](https://en.wikipedia.org/wiki/Quest_Diagnostics)
 * [Respiratory sounds](https://en.wikipedia.org/wiki/Respiratory_sounds)
   * [Analysis of respiratory sounds: state of the art](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2990233/)
