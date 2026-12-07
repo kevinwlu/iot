@@ -71,6 +71,7 @@
   * [Olivetti faces dataset](https://scikit-learn.org/0.19/datasets/olivetti_faces.html)
     * [Face Recognition on Olivetti Dataset](https://www.kaggle.com/code/serkanpeldek/face-recognition-on-olivetti-dataset)
   * [PimEyes](https://en.wikipedia.org/wiki/PimEyes) is a Polish website for facial recognition
+  * [Like humans, wasps seem to recognize faces as more than the sum of their parts](https://www.science.org/content/article/humans-wasps-seem-recognize-faces-more-sum-their-parts)
 * [FERET facial recognition technology](https://en.wikipedia.org/wiki/FERET_(facial_recognition_technology))
 * [FERET database](https://en.wikipedia.org/wiki/FERET_database)
 * [Hasty.ai](https://hasty.ai/docs/mp-wiki/getting-started/introduction) vision AI projects
