@@ -76,6 +76,7 @@
   * [W. Edwards Deming](https://en.wikipedia.org/wiki/W._Edwards_Deming) 1900&mdash;1993
   * [The W. Edwards Deming Institute](https://deming.org/)
 * [Requirement](https://en.wikipedia.org/wiki/Requirement)
+* [Service-level agreement](https://en.wikipedia.org/wiki/Service-level_agreement) (SLA)
 * [Supply chain](https://en.wikipedia.org/wiki/Supply_chain)
   * [Cold chain](https://en.wikipedia.org/wiki/Cold_chain)
   * [Shelf life](https://en.wikipedia.org/wiki/Shelf_life)
